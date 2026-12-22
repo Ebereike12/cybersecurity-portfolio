@@ -2,7 +2,7 @@
 **CompTIA Security+ | SOC Operations • Vulnerability Assessment • Digital Forensics**
 
 ## About Me
-I am a cybersecurity professional with an engineering background (M.Eng and B.Eng, Petroleum Engineering). I build practical skills through hands-on labs in security monitoring, traffic analysis, vulnerability assessment and investigations. I am seeking a remote cybersecurity internship where I can contribute and keep learning.
+I am a cybersecurity professional with an engineering background (M.Eng and B.Eng. Petroleum Engineering). I build practical skills through hands-on labs in security monitoring, traffic analysis, vulnerability assessment and investigations. I am seeking a remote cybersecurity internship where I can contribute and keep learning.
 
 ## Core Skills
 - **Security Operations:** Security monitoring, threat detection, incident response
